@@ -4,7 +4,6 @@ describe OrdersProcessor do
   subject { described_class.call(file) }
 
   describe '#call' do
-
     context 'with valid data' do
       let(:file) do
         file_content = <<~TXT

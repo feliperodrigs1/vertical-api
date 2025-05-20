@@ -12,7 +12,7 @@ Rails.application.routes.draw do
     namespace :v1 do
       post 'upload_txt', to: 'uploads#upload_txt'
 
-      resources :users, only: :index
+      get 'user_orders', to: 'user_orders#index'
     end
   end
 end

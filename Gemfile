@@ -49,6 +49,8 @@ group :development, :test do
 
   # tests
   gem 'rspec-rails'
+  gem 'factory_bot_rails'
+  gem 'ffaker'
 end
 
 

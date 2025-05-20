@@ -6,7 +6,7 @@ class OrderSerializer < ActiveModel::Serializer
   end
 
   def total
-    object.order_products.sum(&:value).round(2).to_s
+    format('%.2f', object.order_products.sum(&:value))
   end
 
   def date
