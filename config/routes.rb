@@ -8,5 +8,9 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
 
-  post '/upload_txt', to: 'uploads#upload_txt'
+  namespace :api do
+    namespace :v1 do
+      post 'upload_txt', to: 'uploads#upload_txt'
+    end
+  end
 end

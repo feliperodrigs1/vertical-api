@@ -42,6 +42,10 @@ group :development, :test do
   # debugging
   gem 'pry'
   gem 'pry-rails'
+  gem 'pry-byebug'
+
+  # tests
+  gem 'rspec-rails'
 end
 
 
