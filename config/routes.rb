@@ -11,6 +11,8 @@ Rails.application.routes.draw do
   namespace :api do
     namespace :v1 do
       post 'upload_txt', to: 'uploads#upload_txt'
+
+      resources :users, only: :index
     end
   end
 end
