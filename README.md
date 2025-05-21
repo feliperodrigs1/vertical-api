@@ -2,7 +2,7 @@
 
 ## Problema
 Processar um determinado arquivo .txt, contendo uma série de pedidos, e formatá-lo, transformando em um arquivo .json.
-Seguindo o padrão informado para como retorno do endpoint.
+Seguindo o padrão informado para retorno do endpoint.
 
 ## Tecnologias Usadas
 - Ruby 3.2.3
@@ -73,7 +73,7 @@ end
 Seguindo a documentação:
 ![image](https://github.com/user-attachments/assets/43eb7eb2-e9a2-4a3c-a06a-d32a83fde0c2)
 
-Depois que já temos as informações corretas, são feitas as inserções no banco, criando ou atualizando (se o registro já existe).
+Depois que já temos as informações corretas em formato de atributos, são feitas as inserções no banco, criando ou atualizando (se o registro já existe).
 
 ### Consultas
 
